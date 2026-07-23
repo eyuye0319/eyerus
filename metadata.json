@@ -1,0 +1,6 @@
+{
+  "name": "Wubgzer Todo",
+  "description": "A modern, professional portfolio-grade Todo application built by Wubgzer Alemayehu with React, TypeScript, Tailwind CSS, and LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
